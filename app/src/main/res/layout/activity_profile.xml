@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- TITLE -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Donor Profile"
+            android:textColor="#222222"
+            android:textSize="32sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Complete your donor information"
+            android:textColor="#777777"
+            android:textSize="16sp"
+            android:layout_marginTop="6dp"/>
+
+        <!-- NAME -->
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/nameEdit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Full Name"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- PHONE -->
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/phoneEdit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Phone Number"
+                android:inputType="phone"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- LOCATION -->
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/locationEdit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Location"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- BLOOD GROUP -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Blood Group"
+            android:textColor="#222222"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="26dp"/>
+
+        <RadioGroup
+            android:id="@+id/bloodGroupRadio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <RadioButton
+                android:id="@+id/aplus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A+"/>
+
+            <RadioButton
+                android:id="@+id/aminus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A-"/>
+
+            <RadioButton
+                android:id="@+id/bplus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="B+"/>
+
+            <RadioButton
+                android:id="@+id/bminus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="B-"/>
+
+            <RadioButton
+                android:id="@+id/oplus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="O+"/>
+
+            <RadioButton
+                android:id="@+id/ominus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="O-"/>
+
+            <RadioButton
+                android:id="@+id/abplus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AB+"/>
+
+            <RadioButton
+                android:id="@+id/abminus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AB-"/>
+
+        </RadioGroup>
+
+        <!-- SAVE BUTTON -->
+
+        <Button
+            android:id="@+id/saveBtn"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="34dp"
+            android:text="Save Donor Profile"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#FF1744"/>
+
+    </LinearLayout>
+
+</ScrollView>
